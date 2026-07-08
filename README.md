@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Event-Driven Order Processing Pipeline
 
 An event-driven microservices architecture simulating real-world e-commerce checkout and order processing. The system implements production-grade distributed system patterns using **FastAPI**, **PostgreSQL**, **RabbitMQ**, and **Redis** under **Docker Compose**.
@@ -251,3 +252,6 @@ python scripts/test_flow.py
     2. Any log statement uses a custom JSON formatter that automatically pulls the `correlation_id` from the context and prints it in the log record.
     3. When publishing an event to RabbitMQ, we inject the `correlation_id` into the message header properties.
     4. The downstream consumer extracts the `correlation_id` from the AMQP headers, stores it in its local `contextvars` before executing the handler, and passes it forward in any subsequent events.
+=======
+# Order-Routing-Broker-based-Inventory-Transactions
+>>>>>>> 2fab5e249d634608233a172b94ffcab450805225
